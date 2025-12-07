@@ -1,0 +1,6 @@
+pandas
+requests
+flume-ng
+happybase
+kafka-python
+pyarrow

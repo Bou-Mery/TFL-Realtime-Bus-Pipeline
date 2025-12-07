@@ -1,0 +1,65 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.venv/
+env/
+venv/
+ENV/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+
+*.env
+.env/
+.venv/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints
+
+# Pytest
+
+.cache/
+.pytest_cache/
+
+# Docker
+
+*.log
+docker-compose.override.yml
+*.env
+**/Dockerfile.old
+
+# Kafka / Flume / Logs
+
+logs/
+*.log
+data/
+*.pid
+
+# OS files
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDEs
+
+.vscode/
+.idea/
+*.iml
+
+# Misc
+
+*.bak
+*.tmp
+*.orig
+*.backup
